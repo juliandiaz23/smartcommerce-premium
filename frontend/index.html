@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>SmartCommerce Premium</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-store"></i>
+
+            SmartCommerce
+
+        </div>
+
+        <div class="menu">
+
+            <a href="#inicio">Inicio</a>
+            <a href="#inventario">Inventario</a>
+            <a href="#productosSection">Productos</a>
+            <a href="#dashboard">Dashboard</a>
+
+        </div>
+
+        <div class="buscador">
+
+            <input
+                type="text"
+                id="buscar"
+                placeholder="Buscar producto..."
+                onkeyup="filtrarProductos()"
+            >
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <h1>
+                Bienvenido a
+                <span>SmartCommerce</span>
+            </h1>
+
+            <p>
+                Sistema profesional de gestión
+                de inventario.
+            </p>
+
+            <button onclick="irProductos()">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Ver Productos
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD -->
+
+    <section
+    class="estadisticas"
+    id="dashboard">
+
+        <div class="card-stat">
+
+            <i class="fa-solid fa-box"></i>
+
+            <h2 id="totalProductos">0</h2>
+
+            <p>Productos</p>
+
+        </div>
+
+        <div class="card-stat">
+
+            <i class="fa-solid fa-warehouse"></i>
+
+            <h2 id="totalStock">0</h2>
+
+            <p>Stock Total</p>
+
+        </div>
+
+    </section>
+
+    <!-- FORMULARIO -->
+
+    <section
+    class="formulario"
+    id="inventario">
+
+        <h2>
+            Registrar Producto
+        </h2>
+
+        <div class="inputs">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre producto"
+            >
+
+            <input
+                type="number"
+                id="precio"
+                placeholder="Precio"
+            >
+
+            <input
+                type="number"
+                id="stock"
+                placeholder="Stock"
+            >
+
+            <input
+                type="text"
+                id="imagen"
+                placeholder="URL imagen"
+            >
+
+            <button onclick="guardarProducto()">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Guardar
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTOS -->
+
+    <section
+    class="productos-section"
+    id="productosSection">
+
+        <h2>
+            Productos Registrados
+        </h2>
+
+        <div
+            id="productos"
+            class="contenedor-productos"
+        >
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            SmartCommerce Premium © 2026
+        </p>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
